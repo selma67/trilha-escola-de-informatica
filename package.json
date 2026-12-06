@@ -1,0 +1,11 @@
+{
+  "name": "trilha-escola-de-informatica",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 server.py",
+    "build:dev": "python3 build.py",
+    "build": "python3 build.py",
+    "typecheck": "python3 build.py"
+  }
+}
